@@ -1,0 +1,43 @@
+{
+  "best_model": "GradientBoosting",
+  "metrics": {
+    "MAE": 1015.62,
+    "RMSE": 3525.76,
+    "R2": 0.9772,
+    "MAPE": 10.26
+  },
+  "cv_results": {
+    "mean": 0.9901,
+    "std": 0.0006
+  },
+  "feature_count": 25,
+  "train_samples": 2240,
+  "test_samples": 560,
+  "trained_at": "2026-05-22T11:25:03.140675",
+  "all_models": {
+    "RandomForest": {
+      "MAE": 1304.64,
+      "RMSE": 4389.04,
+      "R2": 0.9646,
+      "MAPE": 12.25
+    },
+    "GradientBoosting": {
+      "MAE": 1015.62,
+      "RMSE": 3525.76,
+      "R2": 0.9772,
+      "MAPE": 10.26
+    },
+    "ExtraTrees": {
+      "MAE": 1295.3,
+      "RMSE": 4374.02,
+      "R2": 0.9649,
+      "MAPE": 11.96
+    },
+    "Ridge": {
+      "MAE": 7726.19,
+      "RMSE": 23510.19,
+      "R2": -0.0149,
+      "MAPE": 71.88
+    }
+  }
+}

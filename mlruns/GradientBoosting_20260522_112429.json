@@ -1,0 +1,21 @@
+{
+  "run_id": "20260522_112429_GradientBoosting",
+  "model": "GradientBoosting",
+  "timestamp": "2026-05-22T11:24:48.704933",
+  "params": {
+    "n_estimators": 200,
+    "learning_rate": 0.08,
+    "max_depth": 5,
+    "subsample": 0.8
+  },
+  "metrics": {
+    "MAE": 1015.62,
+    "RMSE": 3525.76,
+    "R2": 0.9772,
+    "MAPE": 10.26,
+    "cv_r2_mean": 0.9901,
+    "cv_r2_std": 0.0006,
+    "train_time_s": 3.01
+  },
+  "tags": {}
+}
